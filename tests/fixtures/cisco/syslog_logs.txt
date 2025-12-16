@@ -1,0 +1,10 @@
+<166>Jul 15 14:30:00 fw01.example.com %ASA-6-302013: Built inbound TCP connection 12345678 for outside:192.0.2.100/54321 (192.0.2.100/54321) to inside:198.51.100.50/443 (198.51.100.50/443)
+<166>Jul 15 14:30:05 fw01.example.com %ASA-6-302014: Teardown TCP connection 12345678 for outside:192.0.2.100/54321 to inside:198.51.100.50/443 duration 0:00:05 bytes 1024 TCP FINs
+<163>Jul 15 14:31:00 fw01.example.com %ASA-4-106023: Deny tcp src outside:203.0.113.50/12345 dst inside:198.51.100.50/22 by access-group "outside_access_in" [0x0, 0x0]
+<166>Jul 15 14:32:00 fw01.example.com %ASA-6-305011: Built dynamic TCP translation from inside:10.0.0.100/54321 to outside:198.51.100.1/54321
+<166>Jul 15 14:33:00 fw01.example.com %ASA-6-113004: AAA user authentication Successful : server = 192.0.2.10 : user = admin
+<163>Jul 15 14:34:00 fw01.example.com %ASA-4-113005: AAA user authentication Rejected : reason = Invalid password : server = 192.0.2.10 : user = baduser
+<166>Jul 15 14:35:00 fw01.example.com %ASA-6-722022: Group <VPN-Users> User <vpnuser> IP <192.0.2.200> SVC Message: 17/INFO/Connection established.
+<166>Jul 15 14:36:00 fw01.example.com %ASA-6-722023: Group <VPN-Users> User <vpnuser> IP <192.0.2.200> SVC Message: 17/INFO/Connection terminated.
+<162>Jul 15 14:37:00 fw01.example.com %ASA-5-111008: User 'admin' executed the 'show running-config' command.
+<161>Jul 15 14:38:00 fw01.example.com %ASA-2-106001: Inbound TCP connection denied from 203.0.113.100/80 to 198.51.100.50/8080 flags SYN on interface outside
